@@ -1316,5 +1316,3 @@ if (!function_exists('checkFlag'))
 		return (($flags & $flag) == $flag) ? true : false;
 	}
 }
-
-?>

@@ -537,5 +537,3 @@ $template->assign_vars(array(
 	'S_HIDDEN_FIELDS' => $s_hidden_fields . (($dl_config['disable_email']) ? '<input type="hidden" name="send_notify" value="0" />' : '')
 	)
 );
-
-?>

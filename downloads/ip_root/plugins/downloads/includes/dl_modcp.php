@@ -1235,5 +1235,3 @@ if (($action == 'manage') && $cat_id)
 		)
 	);
 }
-
-?>

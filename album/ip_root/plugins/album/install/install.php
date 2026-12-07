@@ -267,5 +267,3 @@ $uninstall_data = array(
 		//@todo clean blocks
 	),
 );
-
-?>

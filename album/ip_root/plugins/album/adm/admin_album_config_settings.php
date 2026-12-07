@@ -235,4 +235,3 @@ function album_generate_config_settings_box($config_data)
 		)
 	);
 }
-?>

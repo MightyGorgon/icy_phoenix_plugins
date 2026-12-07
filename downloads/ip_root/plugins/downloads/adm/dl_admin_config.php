@@ -677,5 +677,3 @@ if (@file_exists(IP_ROOT_PATH . 'portal.' . PHP_EXT))
 */
 
 $template->pparse('config');
-
-?>

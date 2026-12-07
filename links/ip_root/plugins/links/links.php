@@ -553,5 +553,3 @@ $template->assign_vars(array(
 );
 
 full_page_generation($template_to_parse, $lang['Site_links'], '', '');
-
-?>

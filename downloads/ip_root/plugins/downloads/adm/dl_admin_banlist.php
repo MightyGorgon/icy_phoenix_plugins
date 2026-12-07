@@ -210,5 +210,3 @@ if ($action == '' || $action == 'edit')
 }
 
 $template->pparse('banlist');
-
-?>

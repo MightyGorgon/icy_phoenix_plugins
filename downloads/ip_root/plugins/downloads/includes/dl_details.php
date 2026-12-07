@@ -457,13 +457,13 @@ if ($file_load)
 		{
 			$code = '';
 			$code_string = 'abcdefghijklmnopqrstuvwxyzABCDEFGHJKLMNOPQRSTUVWXYZ123456789';
-			srand((double)microtime()*1000000);
-			mt_srand((double)microtime()*1000000);
+			srand((float)microtime()*1000000);
+			mt_srand((float)microtime()*1000000);
 
 			for ($i = 0; $i < 5; $i++)
 			{
 				$code_pos = mt_rand(1, strlen($code_string)) - 1;
-				$code .= $code_string{$code_pos};
+				$code .= $code_string[$code_pos];
 			}
 
 			$sql = "INSERT INTO " . DL_HOTLINK_TABLE . "
@@ -727,5 +727,3 @@ $template->assign_vars(array(
 /*
 * The end... Yes? Yes!
 */
-
-?>

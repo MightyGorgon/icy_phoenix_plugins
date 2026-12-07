@@ -24,5 +24,3 @@ class CustomAJAXChatShoutBox extends CustomAJAXChat
 		return $template->getParsedContent();
 	}
 }
-
-?>

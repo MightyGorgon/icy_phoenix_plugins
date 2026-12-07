@@ -15,7 +15,7 @@
 *
 */
 
-define('IN_ICYPHOENIX', true);
+if (!defined('IN_ICYPHOENIX')) define('IN_ICYPHOENIX', true);
 
 if (!empty($setmodules))
 {
@@ -223,5 +223,3 @@ $template->pparse('admin');
 
 // MX Module
 include(IP_ROOT_PATH . ADM . '/page_footer_admin.' . PHP_EXT);
-
-?>

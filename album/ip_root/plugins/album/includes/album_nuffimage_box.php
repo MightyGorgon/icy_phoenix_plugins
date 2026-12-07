@@ -138,5 +138,3 @@ $template->assign_vars(array(
 	'L_SUBMIT' => $lang['Submit'],
 	)
 );
-
-?>

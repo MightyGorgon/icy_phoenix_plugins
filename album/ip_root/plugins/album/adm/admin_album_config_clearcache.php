@@ -49,4 +49,3 @@ function album_generate_config_clearcache($config_data)
 		)
 	);
 }
-?>

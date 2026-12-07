@@ -61,5 +61,3 @@ $class_blogs->blogs_posts_table = BLOGS_POSTS_TABLE;
 include(BLOGS_ROOT_PATH . 'blogs_array.' . PHP_EXT);
 $class_db->main_db_table = PLUGINS_BLOGS_DB_TABLE;
 $class_db->main_db_item = PLUGINS_BLOGS_DB_ITEM;
-
-?>

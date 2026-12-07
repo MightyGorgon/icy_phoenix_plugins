@@ -250,7 +250,7 @@ function album_get_personal_root_id($user_id)
 	}
 
 	//if (is_array($album_data) && sizeof($album_data['data']) > 0)
-	if (($user->data['user_id'] == $user_id) && is_array($album_data) && sizeof($album_data['data']) > 0 && $album_data['personal'][0] == 1)
+	if (($user->data['user_id'] == $user_id) && is_array($album_data) && sizeof($album_data['data']) > 0 && isset($album_data['personal'][0]) && ($album_data['personal'][0] == 1))
 	{
 		return $album_data['id'][0]; // the first array index is always root
 	}
@@ -1781,5 +1781,3 @@ function album_build_last_comments_info($cats)
 		}
 	}
 }
-
-?>

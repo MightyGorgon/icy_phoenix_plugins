@@ -216,5 +216,3 @@ if(($pic_info['filetype'] != 'gif') && ($album_config['use_watermark'] == true) 
 
 $Image->SendToBrowser($pic_info['title_reg'], $pic_info['filetype'], '', '_nuffed', $nuff_http['nuff_recompress_r']);
 $Image->Destroy(); //Destroy whole class including GD image in memory.
-
-?>

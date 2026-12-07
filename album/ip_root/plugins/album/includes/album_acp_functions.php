@@ -209,5 +209,3 @@ function showResultMessage($in_message)
 
 	message_die(GENERAL_MESSAGE, $message);
 }
-
-?>

@@ -479,5 +479,3 @@ class kb_custom_field
 		}
 	}
 }
-
-?>

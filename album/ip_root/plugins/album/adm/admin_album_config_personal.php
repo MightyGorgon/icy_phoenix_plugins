@@ -119,4 +119,3 @@ function album_generate_config_personal_box($config_data)
 		)
 	);
 }
-?>

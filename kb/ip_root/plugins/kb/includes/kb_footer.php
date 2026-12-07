@@ -56,5 +56,3 @@ $template->assign_vars(array(
 );
 
 $template->pparse('kb_footer');
-
-?>

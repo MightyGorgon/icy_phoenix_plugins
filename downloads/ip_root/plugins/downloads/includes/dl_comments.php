@@ -477,5 +477,3 @@ if ($action == 'view' || !$action)
 		message_die(GENERAL_MESSAGE, $lang['No_search_match']);
 	}
 }
-
-?>

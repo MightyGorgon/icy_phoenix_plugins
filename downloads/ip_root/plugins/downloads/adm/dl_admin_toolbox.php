@@ -185,7 +185,7 @@ if ($action == 'check_thumbnails')
 
 	while (false !== ($file=@readdir($dir)))
 	{
-		if ($file{0} != "." && !is_dir($file))
+		if ($file[0] != "." && !is_dir($file))
 		{
 			$real_thumbnails['file_name'][] = $file;
 			$real_thumbnails['file_size'][] = sprintf("%u", @filesize(POSTED_IMAGES_THUMBS_PATH . $file));
@@ -315,7 +315,7 @@ if ($action == 'browse' || $action == '' || $action == 'unassigned')
 
 		if ($path)
 		{
-			$path = ($path{0} == '/') ? substr($path, 1) : $path;
+			$path = ($path[0] == '/') ? substr($path, 1) : $path;
 			$temp_dir = preg_split('[/]', $path);
 			if (sizeof($temp_dir) > 0)
 			{
@@ -404,7 +404,7 @@ if ($action == 'browse' || $action == '' || $action == 'unassigned')
 
 	while (false !== ($file=@readdir($dir)))
 	{
-		if ($file{0} != "." && !is_dir($file))
+		if ($file[0] != "." && !is_dir($file))
 		{
 			$existing_thumbs = TRUE;
 			break;
@@ -517,5 +517,3 @@ if ($action == 'browse' || $action == '' || $action == 'unassigned')
 }
 
 $template->pparse('toolbox');
-
-?>

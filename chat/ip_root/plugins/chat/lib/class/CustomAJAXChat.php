@@ -236,4 +236,3 @@ class CustomAJAXChat extends AJAXChat
 	}
 
 }
-?>

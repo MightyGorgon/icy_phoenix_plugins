@@ -226,5 +226,3 @@ $template->assign_vars(array(
 
 $template_to_parse = $class_plugins->get_tpl_file(ALBUM_TPL_PATH, 'album_search_body.tpl');
 full_page_generation($template_to_parse, $lang['Search'], '', '');
-
-?>

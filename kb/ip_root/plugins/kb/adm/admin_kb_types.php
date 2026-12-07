@@ -15,7 +15,7 @@
 *
 */
 
-define('IN_ICYPHOENIX', true);
+if (!defined('IN_ICYPHOENIX')) define('IN_ICYPHOENIX', true);
 
 if (!empty($setmodules))
 {
@@ -256,5 +256,3 @@ switch ($mode)
 $template->pparse('body');
 
 include(IP_ROOT_PATH . ADM . '/page_footer_admin.' . PHP_EXT);
-
-?>

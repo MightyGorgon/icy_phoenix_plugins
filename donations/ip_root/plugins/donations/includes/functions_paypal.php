@@ -866,5 +866,3 @@ function country_options($default = '')
 
 	return $s_country_options;
 }
-
-?>

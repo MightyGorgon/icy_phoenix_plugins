@@ -809,7 +809,7 @@ else
 		// Generate filename
 		// --------------------------------
 
-		srand((double)microtime() * 1000000); // for older than version 4.2.0 of PHP
+		srand((float)microtime() * 1000000); // for older than version 4.2.0 of PHP
 
 		$pic_base_path = IP_ROOT_PATH . ALBUM_UPLOAD_PATH;
 		$pic_extra_path = '';
@@ -1376,5 +1376,3 @@ function getmicrotime()
 	list($usec, $sec) = explode(' ', microtime());
 	return ((float) $usec + (float) $sec);
 }
-
-?>

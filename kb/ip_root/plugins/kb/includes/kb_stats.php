@@ -77,4 +77,3 @@ if ( $total_articles > 0 )
 {
 	// $template->assign_block_vars( 'pagination', array() );
 }
-?>

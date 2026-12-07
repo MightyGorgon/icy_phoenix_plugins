@@ -340,5 +340,3 @@ $template->assign_vars(array(
 	'SORT_DESC' => ($sort_order == 'DESC') ? 'selected="selected"' : ''
 	)
 );
-
-?>

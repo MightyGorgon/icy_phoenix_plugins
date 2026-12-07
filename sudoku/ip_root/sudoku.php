@@ -37,5 +37,3 @@ if (empty($config['plugins'][$plugin_name]['enabled']) || empty($config['plugins
 define('THIS_FILE', basename(__FILE__));
 include(IP_ROOT_PATH . PLUGINS_PATH . $config['plugins'][$plugin_name]['dir'] . 'common.' . PHP_EXT);
 include(IP_ROOT_PATH . PLUGINS_PATH . $config['plugins'][$plugin_name]['dir'] . 'sudoku.' . PHP_EXT);
-
-?>

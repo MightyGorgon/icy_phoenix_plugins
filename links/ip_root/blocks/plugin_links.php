@@ -118,5 +118,3 @@ if(!function_exists('cms_plugin_links'))
 }
 
 cms_plugin_links();
-
-?>

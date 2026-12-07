@@ -272,5 +272,3 @@ if ($dl_config['disable_popup'] == 0)
 {
 	$template->assign_block_vars('no_dl_popup_notify', array());
 }
-
-?>

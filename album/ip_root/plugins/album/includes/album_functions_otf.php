@@ -176,5 +176,3 @@ function get_images_list($path, $gallery_name)
 	return $js_images_list;
 }
 // FUNCTIONS - END
-
-?>

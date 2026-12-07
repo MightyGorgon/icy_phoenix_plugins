@@ -701,5 +701,3 @@ if (defined('CM_POSTING'))
 //
 //=============[ END Page-Specific Classes ]=========================
 //
-
-?>

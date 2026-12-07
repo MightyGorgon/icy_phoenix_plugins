@@ -19,7 +19,7 @@
 * Informpro @ http://icyphoenix.com
 */
 
-define('IN_ICYPHOENIX', true);
+if (!defined('IN_ICYPHOENIX')) define('IN_ICYPHOENIX', true);
 //if (!defined('IP_ROOT_PATH')) define('IP_ROOT_PATH', AJAX_CHAT_PATH . '../');
 if (!defined('IP_ROOT_PATH')) define('IP_ROOT_PATH', './../../');
 if (!defined('PHP_EXT')) define('PHP_EXT', substr(strrchr(__FILE__, '.'), 1));
@@ -30,5 +30,3 @@ $user->session_begin();
 $auth->acl($user->data);
 $user->setup();
 // End session management
-
-?>

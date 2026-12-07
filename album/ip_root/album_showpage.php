@@ -949,7 +949,7 @@ if(empty($comment_text) && !isset($_POST['rating']))
 	$thumbnail_file = append_sid(album_append_uid('album_thumbnail.' . PHP_EXT . '?pic_id=' . $pic_id));
 	if (($album_config['thumbnail_cache'] == true) && ($album_config['quick_thumbs'] == true))
 	{
-		$thumbnail_file = picture_quick_thumb($thispic[$i]['pic_filename'], $thispic[$i]['pic_thumbnail'], $thumbnail_file);
+		$thumbnail_file = picture_quick_thumb($thispic['pic_filename'], $thispic['pic_thumbnail'], $thumbnail_file);
 	}
 
 	$edit_link_content = $lang['Edit_pic'];
@@ -1284,5 +1284,3 @@ else
 
 	message_die(GENERAL_MESSAGE, $message);
 }
-
-?>

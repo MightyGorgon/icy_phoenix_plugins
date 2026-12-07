@@ -307,5 +307,3 @@ if ($s_bbcb_global)
 // BBCBMG - END
 
 full_page_generation($template_to_parse, $meta_content['page_title'], $meta_content['description'], $meta_content['keywords']);
-
-?>

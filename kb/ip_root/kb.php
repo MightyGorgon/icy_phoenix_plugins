@@ -32,6 +32,11 @@ $cms_page['global_blocks'] = (!empty($cms_config_layouts[$cms_page['page_id']]['
 $cms_auth_level = (isset($cms_config_layouts[$cms_page['page_id']]['view']) ? $cms_config_layouts[$cms_page['page_id']]['view'] : AUTH_ALL);
 check_page_auth($cms_page['page_id'], $cms_auth_level);
 
+if (empty($config['plugins']['kb']['enabled']) || empty($config['plugins']['kb']['dir']))
+{
+	message_die(GENERAL_MESSAGE, 'PLUGIN_DISABLED');
+}
+
 include(IP_ROOT_PATH . PLUGINS_PATH . $config['plugins']['kb']['dir'] . 'common.' . PHP_EXT);
 
 // Instanciate custom fields
@@ -121,5 +126,3 @@ if (!$is_block && !$print_version)
 {
 	page_footer(true, '', true);
 }
-
-?>

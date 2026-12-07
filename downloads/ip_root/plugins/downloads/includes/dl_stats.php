@@ -544,5 +544,3 @@ $template->assign_vars(array(
 	'U_DL_TOP' => append_sid('downloads.' . PHP_EXT)
 	)
 );
-
-?>

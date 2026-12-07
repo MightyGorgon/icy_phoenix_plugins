@@ -233,5 +233,3 @@ $Image->SendToBrowser($pic_info['title_reg'], $pic_info['filetype'], '', '', $al
 
 $Image->Destroy();
 exit;
-
-?>

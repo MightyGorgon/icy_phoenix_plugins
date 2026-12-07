@@ -19,5 +19,3 @@ class CustomAJAXChatInterface extends CustomAJAXChat
 		$this->initDataBaseConnection();
 	}
 }
-
-?>

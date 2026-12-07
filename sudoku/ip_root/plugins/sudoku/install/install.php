@@ -985,5 +985,3 @@ $uninstall_data = array(
 	),
 	'functions' => array(),
 );
-
-?>

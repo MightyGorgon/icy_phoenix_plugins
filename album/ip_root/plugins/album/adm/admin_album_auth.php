@@ -15,7 +15,7 @@
 *
 */
 
-define('IN_ICYPHOENIX', true);
+if (!defined('IN_ICYPHOENIX')) define('IN_ICYPHOENIX', true);
 
 if(!empty($setmodules))
 {
@@ -153,5 +153,3 @@ else
 		message_die(GENERAL_MESSAGE, $message);
 	}
 }
-
-?>

@@ -132,5 +132,3 @@ $template->assign_vars(array(
 	'ALBUM_COPYRIGHT' => $album_copyright
 	)
 );
-
-?>

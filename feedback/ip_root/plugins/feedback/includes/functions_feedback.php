@@ -149,5 +149,3 @@ function build_feedback_rating_image($rating)
 	$rating_image = 'feedback_' . $rating_level . '.png';
 	return $rating_image;
 }
-
-?>

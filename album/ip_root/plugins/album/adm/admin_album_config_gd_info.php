@@ -79,4 +79,3 @@ function album_generate_config_gd_info($config_data)
 		)
 	);
 }
-?>

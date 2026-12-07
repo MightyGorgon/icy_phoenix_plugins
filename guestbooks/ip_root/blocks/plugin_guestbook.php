@@ -282,5 +282,3 @@ if(!function_exists('cms_plugin_guestbook_form'))
 }
 
 cms_plugin_guestbook_form();
-
-?>

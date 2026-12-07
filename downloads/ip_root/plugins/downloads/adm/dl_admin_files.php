@@ -978,5 +978,3 @@ if ($action == '')
 }
 
 $template->pparse('files');
-
-?>

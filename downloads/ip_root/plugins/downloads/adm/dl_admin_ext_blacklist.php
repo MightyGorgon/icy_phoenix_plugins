@@ -143,5 +143,3 @@ if ($action == '')
 }
 
 $template->pparse('ext_bl');
-
-?>

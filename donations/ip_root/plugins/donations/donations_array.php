@@ -321,5 +321,3 @@ foreach ($table_fields as $k => $v)
 	$table_fields[$k]['view_level'] = (isset($table_fields[$k]['view_level']) ? $table_fields[$k]['view_level'] : $donations_admin_auth);
 	$table_fields[$k]['default'] = (isset($table_fields[$k]['default']) ? $table_fields[$k]['default'] : 0);
 }
-
-?>

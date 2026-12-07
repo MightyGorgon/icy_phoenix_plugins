@@ -192,4 +192,3 @@ if(isset($_REQUEST['sessionid']))
 		<?php
 	}
 }
-?>

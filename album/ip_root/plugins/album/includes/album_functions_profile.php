@@ -164,5 +164,3 @@ function album_profile_last_pictures($profiledata)
 	}
 
 }
-
-?>

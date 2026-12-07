@@ -63,5 +63,3 @@ function get_links_config($from_cache = true)
 
 	return $config;
 }
-
-?>

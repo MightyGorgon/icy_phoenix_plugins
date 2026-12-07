@@ -145,4 +145,3 @@ else
 {
 	message_die(GENERAL_ERROR, 'There are no pictures to download');
 }
-?>

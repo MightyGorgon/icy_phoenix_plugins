@@ -487,5 +487,3 @@ class class_blogs
 	}
 
 }
-
-?>

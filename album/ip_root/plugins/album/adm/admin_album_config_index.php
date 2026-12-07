@@ -153,4 +153,3 @@ function album_generate_config_index_box($config_data)
 		)
 	);
 }
-?>

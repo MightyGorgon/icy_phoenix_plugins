@@ -194,5 +194,3 @@ switch ($action)
 }
 
 $template->pparse('body');
-
-?>

@@ -280,5 +280,3 @@ $template->assign_vars(array(
 );
 
 $template->pparse('stats');
-
-?>

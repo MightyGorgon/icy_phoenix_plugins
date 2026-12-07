@@ -1329,5 +1329,3 @@ class cash_user
 //
 $cash = new cash_table();
 $cm_groups = new cash_groups();
-
-?>

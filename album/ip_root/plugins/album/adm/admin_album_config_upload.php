@@ -186,4 +186,3 @@ function album_generate_config_upload_box($config_data)
 		)
 	);
 }
-?>

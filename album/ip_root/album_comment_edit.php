@@ -301,5 +301,3 @@ else
 
 	message_die(GENERAL_MESSAGE, $message);
 }
-
-?>

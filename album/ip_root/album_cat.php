@@ -544,5 +544,3 @@ if (empty($album_view_mode))
 
 $template_to_parse = $class_plugins->get_tpl_file(ALBUM_TPL_PATH, $template_to_parse);
 full_page_generation($template_to_parse, $meta_content['page_title'], $meta_content['description'], $meta_content['keywords']);
-
-?>

@@ -173,7 +173,7 @@ function album_display_admin_index($cur = ALBUM_ROOT_CATEGORY, $level = 0, $max_
 	} // if we are above the root level
 
 	// display the sub-level
-	for ($i = 0; $i < sizeof($album_data['sub'][$cur]); $i++)
+	for ($i = 0; $i < (isset($album_data['sub'][$cur]) ? sizeof($album_data['sub'][$cur]) : 0); $i++)
 	{
 		$column_offset = album_display_admin_index($album_data['sub'][$cur][$i], $level + 1, $max_level, $column_offset);
 	}
@@ -259,7 +259,7 @@ function album_build_index($user_id, &$keys, $cur_cat_id = ALBUM_ROOT_CATEGORY, 
 		album_get_sub_cat_ids($cat_id, $cats, ALBUM_AUTH_VIEW, ALBUM_INCLUDE_PARENT_ID);
 
 		// we got the cat_id, we now need to get the value for the next sub category for this category
-		for ($j = 0; $j < sizeof($album_data['sub'][$cur_cat_id]); $j++)
+		for ($j = 0; $j < (isset($album_data['sub'][$cur_cat_id]) ? sizeof($album_data['sub'][$cur_cat_id]) : 0); $j++)
 		{
 			$link = '';
 
@@ -412,11 +412,11 @@ function album_build_index($user_id, &$keys, $cur_cat_id = ALBUM_ROOT_CATEGORY, 
 
 		if ($xs_new)
 		{
-			$cat_img = (intval(sizeof($sub_cats)) >0) ? $images['forum_sub_unread'] : $cat_img = $images['forum_nor_unread'];
+			$cat_img = (intval(isset($sub_cats) ? sizeof($sub_cats) : 0) > 0) ? $images['forum_sub_unread'] : $cat_img = $images['forum_nor_unread'];
 		}
 		else
 		{
-			$cat_img = (intval(sizeof($sub_cats)) >0) ? $images['forum_sub_read'] : $cat_img = $images['forum_nor_read'];
+			$cat_img = (intval(isset($sub_cats) ? sizeof($sub_cats) : 0) > 0) ? $images['forum_sub_read'] : $cat_img = $images['forum_nor_read'];
 		}
 		if (($config['url_rw'] == '1') || (($config['url_rw_guests'] == '1') && ($user->data['user_id'] == ANONYMOUS)))
 		{
@@ -569,7 +569,7 @@ function album_build_index($user_id, &$keys, $cur_cat_id = ALBUM_ROOT_CATEGORY, 
 	} // if ($level == 0)...
 
 	// display sub-levels
-	for ($i = 0; $i < sizeof($album_data['sub'][$cur_cat_id]); $i++)
+	for ($i = 0; $i < (isset($album_data['sub'][$cur_cat_id]) ? sizeof($album_data['sub'][$cur_cat_id]) : 0); $i++)
 	{
 		if (!empty($keys['keys'][$album_data['sub'][$cur_cat_id][$i]]))
 		{
@@ -759,7 +759,7 @@ function album_get_sub_cat_ids($cur_cat_id = ALBUM_ROOT_CATEGORY, &$cats, $auth_
 	}
 
 	// get all the sub category id for current sub category
-	for ($j = 0; $j < sizeof($album_data['sub'][$cur_cat_id]); $j++)
+	for ($j = 0; $j < (isset($album_data['sub'][$cur_cat_id]) ? sizeof($album_data['sub'][$cur_cat_id]) : 0); $j++)
 	{
 		$subcur = $album_data['sub'][$cur_cat_id][$j];
 		$subthis = $album_data['keys'][$subcur];
@@ -775,7 +775,7 @@ function album_get_sub_cat_ids($cur_cat_id = ALBUM_ROOT_CATEGORY, &$cats, $auth_
 	}
 
 	// do this for each sub category... recursive
-	for ($i = 0; $i < sizeof($album_data['sub'][$cur_cat_id]); $i++)
+	for ($i = 0; $i < (isset($album_data['sub'][$cur_cat_id]) ? sizeof($album_data['sub'][$cur_cat_id]) : 0); $i++)
 	{
 		album_get_sub_cat_ids($album_data['sub'][$cur_cat_id][$i], $cats);
 	}
@@ -1670,5 +1670,3 @@ function album_generate_super_cells($columns, $indexes)
 		$toggle = !$toggle;
 	}
 }
-
-?>

@@ -38,5 +38,3 @@ if (!class_exists('class_form')) include(IP_ROOT_PATH . 'includes/class_form.' .
 if (empty($class_form)) $class_form = new class_form();
 
 include_once(FEEDBACK_ROOT_PATH . 'includes/functions_feedback.' . PHP_EXT);
-
-?>

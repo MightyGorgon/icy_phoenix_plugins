@@ -187,5 +187,3 @@ function album_debug_render($variable, $array_level = 0)
 			return 'Unknown Type';
 	}
 }
-
-?>

@@ -264,5 +264,3 @@ function kb_auth($type, $cat_id, $user_data, $f_access = '', $f_access_group = '
 	//die(var_export($auth_user));
 	return $auth_user;
 }
-
-?>

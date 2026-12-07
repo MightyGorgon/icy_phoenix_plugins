@@ -47,5 +47,3 @@ $settings_data = array(
 );
 
 $this->init_plugins_config($settings_details, $settings_data);
-
-?>

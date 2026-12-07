@@ -502,5 +502,3 @@ $template->assign_vars(array(
 	'S_AUTH_LIST' => $auth_list
 	)
 );
-
-?>

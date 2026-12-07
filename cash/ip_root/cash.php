@@ -535,5 +535,3 @@ switch($mode)
 		full_page_generation('cash_exchange.tpl', $lang['Exchange'], '', '');
 		break;
 }
-
-?>

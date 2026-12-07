@@ -1619,5 +1619,3 @@ class dlmod
 		return $bug_tracker;
 	}
 }
-
-?>

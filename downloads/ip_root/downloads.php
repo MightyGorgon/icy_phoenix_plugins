@@ -318,13 +318,13 @@ if (($view == 'broken') && $df_id && $cat_id && ($user->data['session_logged_in'
 		{
 			$code = '';
 			$code_string = 'abcdefghijklmnopqrstuvwxyzABCDEFGHJKLMNOPQRSTUVWXYZ123456789';
-			srand((double)microtime() * 1000000);
-			mt_srand((double)microtime() * 1000000);
+			srand((float)microtime() * 1000000);
+			mt_srand((float)microtime() * 1000000);
 
 			for ($i = 0; $i < 5; $i++)
 			{
 				$code_pos = mt_rand(1, strlen($code_string)) - 1;
-				$code .= $code_string{$code_pos};
+				$code .= $code_string[$code_pos];
 			}
 
 			$sql = "DELETE FROM " . DL_HOTLINK_TABLE . "
@@ -891,7 +891,7 @@ elseif ($view == 'load')
 			$last = strlen($mem_limit) - 1;
 			$max_mem_limit = (int)$mem_limit;
 
-			switch($mem_limit{$last})
+			switch($mem_limit[$last])
 			{
 				case 'G':
 					$max_mem_limit *= 1024;
@@ -1527,6 +1527,10 @@ if (empty($view) && !$inc_module)
 			$cat_desc = $index[$cat_id]['description'];
 			$cat_view = $index[$cat_id]['nav_path'];
 			$cat_sublevel = $index[$cat_id]['sublevel'];
+			if (!isset($cat_sublevel['cat_path']))
+			{
+				$cat_sublevel['cat_path'] = array();
+			}
 
 			if ($cat_desc)
 			{
@@ -1965,5 +1969,3 @@ $template->set_filenames(array('body' => $template_to_parse));
 $template->pparse('body');
 include(IP_ROOT_PATH . DL_PLUGIN_PATH . 'includes/dl_footer.' . PHP_EXT);
 page_footer(true, '', true);
-
-?>

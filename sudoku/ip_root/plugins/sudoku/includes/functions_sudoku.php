@@ -21,10 +21,10 @@ if (!defined('IN_ICYPHOENIX'))
 }
 
 // constants
-define(EASY, 1);
-define(MEDIUM, 2);
-define(HARD, 3);
-define(VERY_HARD, 4);
+define('EASY', 1);
+define('MEDIUM', 2);
+define('HARD', 3);
+define('VERY_HARD', 4);
 
 //
 // begin functions
@@ -304,5 +304,3 @@ function sudoku_grid_success($pack, $num, $curr_points, $redirect)
 //
 // end functions
 //
-
-?>

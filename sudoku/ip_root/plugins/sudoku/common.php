@@ -63,6 +63,3 @@ $images['sudoku_27'] = SUDOKU_IMG_PATH . '7_ran.gif';
 $images['sudoku_28'] = SUDOKU_IMG_PATH . '8_ran.gif';
 $images['sudoku_29'] = SUDOKU_IMG_PATH . '9_ran.gif';
 // SUDOKU IMAGES - END
-
-
-?>

@@ -113,5 +113,3 @@ define('ALBUM_PRIVATE', 3);
 // Pic watch
 define('COMMENT_WATCH_UN_NOTIFIED', 0);
 define('COMMENT_WATCH_NOTIFIED', 1);
-
-?>

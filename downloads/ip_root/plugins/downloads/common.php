@@ -29,5 +29,3 @@ if (empty($class_plugins)) $class_plugins = new class_plugins();
 include_once(IP_ROOT_PATH . 'includes/functions_post.' . PHP_EXT);
 
 setup_extra_lang(array('lang_downloads'), DL_ROOT_PATH . 'language/');
-
-?>

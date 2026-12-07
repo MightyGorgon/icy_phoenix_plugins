@@ -58,5 +58,3 @@ define('RADIO', 2);
 define('SELECT', 3);
 define('SELECT_MULTIPLE', 4);
 define('CHECKBOX', 5);
-
-?>

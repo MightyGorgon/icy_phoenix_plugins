@@ -171,5 +171,3 @@ else
 
 	get_kb_articles($category_id, '1', 'articlerow', $start, $kb_config['art_pagination'], $kb_is_auth);
 }
-
-?>

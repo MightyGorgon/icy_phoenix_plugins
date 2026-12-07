@@ -322,5 +322,3 @@ if(!function_exists('cms_block_album'))
 }
 
 cms_block_album();
-
-?>

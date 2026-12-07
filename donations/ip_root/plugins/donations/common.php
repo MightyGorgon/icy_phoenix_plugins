@@ -48,5 +48,3 @@ if (empty($class_form)) $class_form = new class_form();
 
 if (!class_exists('class_db')) include(IP_ROOT_PATH . 'includes/class_db.' . PHP_EXT);
 if (empty($class_db)) $class_db = new class_db();
-
-?>

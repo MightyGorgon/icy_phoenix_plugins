@@ -1092,5 +1092,3 @@ if ($user->data['session_logged_in'])
 }
 
 $dl_config['show_footer_legend'] = false;
-
-?>

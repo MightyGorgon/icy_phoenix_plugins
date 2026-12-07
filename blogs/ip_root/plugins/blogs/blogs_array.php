@@ -566,5 +566,3 @@ $comment_data = array(
 	'post_flags' => 0
 );
 */
-
-?>

@@ -161,5 +161,3 @@ $redirect_url = append_sid('links.' . PHP_EXT);
 meta_refresh(3, $redirect_url);
 
 message_die(GENERAL_MESSAGE, $message);
-
-?>

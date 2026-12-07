@@ -171,5 +171,3 @@ $rdf = str_replace("&uuml;", "ü", $rdf);
 
 // Output the RDF
 echo $rdf;
-
-?>

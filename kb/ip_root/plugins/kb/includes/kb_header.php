@@ -151,5 +151,3 @@ if ($kb_config['stats_list'] == 1)
 }
 
 $template->pparse('kb_header');
-
-?>

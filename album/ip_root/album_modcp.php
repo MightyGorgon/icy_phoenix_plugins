@@ -1013,5 +1013,3 @@ else
 		message_die(GENERAL_ERROR, 'Invalid_mode');
 	}
 }
-
-?>

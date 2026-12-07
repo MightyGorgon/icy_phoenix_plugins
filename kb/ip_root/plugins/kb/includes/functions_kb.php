@@ -1736,12 +1736,12 @@ function kb_word_wrap_pass($message)
 
 	for ($num = 0;$num < strlen($message);$num++)
 	{
-		$curChar = $message{$num};
+		$curChar = $message[$num];
 
 		if ($curChar == "<")
 		{
 			for ($snum = 0;$snum < strlen($ampText);$snum++)
-			kb_addWrap($ampText{$snum}, $ampText{$snum+1}, $finalText, $tempText, $curCount, $tempCount);
+			kb_addWrap($ampText[$snum], $ampText[$snum+1], $finalText, $tempText, $curCount, $tempCount);
 			$ampText = "";
 			$tempText .= "<";
 			$inTag = true;
@@ -1756,25 +1756,25 @@ function kb_word_wrap_pass($message)
 		elseif ($curChar == "&")
 		{
 			for ($snum = 0;$snum < strlen($ampText);$snum++)
-			kb_addWrap($ampText{$snum}, $ampText{$snum+1}, $finalText, $tempText, $curCount, $tempCount);
+			kb_addWrap($ampText[$snum], $ampText[$snum+1], $finalText, $tempText, $curCount, $tempCount);
 			$ampText = "&";
 		}elseif (strlen($ampText) < $longestAmp && $curChar == ";" &&
 				(strlen(html_entity_decode("$ampText;")) == 1 || preg_match('/^&#[0-9][0-9]*$/', $ampText)))
 		{
-			kb_addWrap("$ampText;", $message{$num+1}, $finalText, $tempText, $curCount, $tempCount);
+			kb_addWrap("$ampText;", $message[$num+1], $finalText, $tempText, $curCount, $tempCount);
 			$ampText = "";
 		}
 		elseif (strlen($ampText) >= $longestAmp || $curChar == ";")
 		{
 			for ($snum = 0;$snum < strlen($ampText);$snum++)
-			kb_addWrap($ampText{$snum}, $ampText{$snum+1}, $finalText, $tempText, $curCount, $tempCount);
-			kb_addWrap($curChar, $message{$num+1}, $finalText, $tempText, $curCount, $tempCount);
+			kb_addWrap($ampText[$snum], $ampText[$snum+1], $finalText, $tempText, $curCount, $tempCount);
+			kb_addWrap($curChar, $message[$num+1], $finalText, $tempText, $curCount, $tempCount);
 			$ampText = "";
 		}
 		elseif (strlen($ampText) != 0 && strlen($ampText) < $longestAmp)
 			$ampText .= $curChar;
 		else
-			kb_addWrap($curChar, $message{$num+1}, $finalText, $tempText, $curCount, $tempCount);
+			kb_addWrap($curChar, $message[$num+1], $finalText, $tempText, $curCount, $tempCount);
 	}
 
 	return $finalText . $tempText;
@@ -1840,5 +1840,3 @@ if(!defined('ENT_QUOTES'))
 {
 	define('ENT_QUOTES', 3);
 }
-
-?>

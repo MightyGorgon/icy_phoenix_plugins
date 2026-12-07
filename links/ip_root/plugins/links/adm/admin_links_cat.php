@@ -17,7 +17,7 @@
 *
 */
 
-define('IN_ICYPHOENIX', true);
+if (!defined('IN_ICYPHOENIX')) define('IN_ICYPHOENIX', true);
 
 $plugin_name = 'links';
 if(!empty($setmodules))
@@ -346,5 +346,3 @@ else
 }
 
 /* Powered by Photo Link v2.x.x (c) 2002-2003 Smartor */
-
-?>

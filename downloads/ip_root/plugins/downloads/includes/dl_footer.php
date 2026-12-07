@@ -226,5 +226,3 @@ if (sizeof($index) || $cat)
 	*/
 	$template->pparse('dl_footer');
 }
-
-?>

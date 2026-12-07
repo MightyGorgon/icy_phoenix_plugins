@@ -19,6 +19,11 @@ $auth->acl($user->data);
 $user->setup();
 // End session management
 
+if (empty($config['plugins']['kb']['enabled']) || empty($config['plugins']['kb']['dir']))
+{
+	message_die(GENERAL_MESSAGE, 'PLUGIN_DISABLED');
+}
+
 include(IP_ROOT_PATH . PLUGINS_PATH . $config['plugins']['kb']['dir'] . 'common.' . PHP_EXT);
 
 // Mode
@@ -199,7 +204,7 @@ switch ($mode)
 			$result_array = serialize($store_search_data);
 			unset($store_search_data);
 
-			mt_srand ((double) microtime() * 1000000);
+			mt_srand ((float) microtime() * 1000000);
 			$search_id = mt_rand();
 
 			$sql = "UPDATE " . KB_SEARCH_TABLE . "
@@ -401,5 +406,3 @@ if (!$is_block)
 {
 	page_footer(true, '', true);
 }
-
-?>

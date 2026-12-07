@@ -68,5 +68,3 @@ $class_guestbooks->guestbooks_posts_table = GUESTBOOKS_POSTS_TABLE;
 include(GUESTBOOKS_ROOT_PATH . 'guestbooks_array.' . PHP_EXT);
 $class_db->main_db_table = PLUGINS_GUESTBOOKS_DB_TABLE;
 $class_db->main_db_item = PLUGINS_GUESTBOOKS_DB_ITEM;
-
-?>
